@@ -1,13 +1,13 @@
 {
-    "function": "bin.tabpfnv2_finetune.main",
+    "function": null,
     "gpus": [
         "NVIDIA A100-SXM4-80GB"
     ],
     "n_parameters": 7243978,
     "scores": {
-        "train": 0.8834075552825553,
-        "val": 0.8731767234761246,
-        "test": 0.8721208770960015
+        "train": 0.8839834152334153,
+        "val": 0.8754798096115461,
+        "test": 0.8721822983846201
     },
-    "time": "0:31:56.629286"
+    "time": "0:25:28.361051"
 }

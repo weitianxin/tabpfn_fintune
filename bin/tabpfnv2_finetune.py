@@ -170,7 +170,7 @@ class TabPFN2(nn.Module):
 
         state_dict = torch.load(
             lib.PROJECT_DIR / checkpoint,
-            weights_only=True,
+            weights_only=False,
         )["state_dict"]
 
         # Loading just the relevant part of the state dict

@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=7 uv run -- python bin/tabpfnv2_finetune.py exp/full-finetune/adult/evaluation/0.toml --force

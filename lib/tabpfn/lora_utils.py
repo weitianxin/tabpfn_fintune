@@ -7,7 +7,10 @@ import torch.nn.functional as F
 from lib.tabpfn.model.multi_head_attention import MultiHeadAttention
 from lib.tabpfn.model.memory import support_save_peak_mem_factor
 from rtdl_num_embeddings import LinearEmbeddings
-from typing import Literal, NotRequired, TypedDict
+try:
+    from typing import TypedDict, Required, NotRequired, Literal  # 3.11+
+except ImportError:  # 3.10 及以下
+    from typing_extensions import TypedDict, Required, NotRequired, Literal
 
 try:
     import loralib as lora
